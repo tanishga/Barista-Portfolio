@@ -11,7 +11,7 @@ espresso preparation, milk steaming, classic coffee
 beverages and basic latte art.
 
 I'm also preparing to study Electrical and Electronic
-Engineering through Curtin College in Perth, Australia.
+Engineering through Curtin College
 
 ## Portfolio Sections
 
